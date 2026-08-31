@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraSalon — Premium Salon & Parlour Booking Management Demo</title>
+  <meta name="description" content="Explore AuraSalon, an elegant, modern, all-in-one salon management and real-time appointment booking system demo. Perfect for salons, spas, and beauty startups.">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">
+      <div class="logo-icon">A</div>
+      <div class="logo-text">Aura<span>Salon</span></div>
+    </a>
+    
+    <ul class="nav-links">
+      <li><a href="#problem-solution" class="nav-link">Overview</a></li>
+      <li><a href="#live-demo" class="nav-link">Live Demo</a></li>
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#workflow" class="nav-link">How It Works</a></li>
+      <li><a href="#gallery" class="nav-link">Screenshots</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    
+    <div class="nav-actions">
+      <a href="#live-demo" class="btn btn-secondary">Try Live Demo</a>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Sidebar -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#problem-solution" class="mobile-nav-link">Overview</a>
+    <a href="#live-demo" class="mobile-nav-link">Live Demo</a>
+    <a href="#features" class="mobile-nav-link">Features</a>
+    <a href="#workflow" class="mobile-nav-link">How It Works</a>
+    <a href="#gallery" class="mobile-nav-link">Screenshots</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="#live-demo" class="btn btn-primary" style="margin-top: 20px;">Book Demo Appt</a>
+  </div>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tag">DEMO PORTFOLIO SHOWCASE</span>
+        <h1 class="hero-title">Book Your <span>Glow-Up</span> in Seconds. Manage with Ease.</h1>
+        <p class="hero-subtitle">Elevate your client experience and streamline staff scheduling with AuraSalon. Say goodbye to double bookings and empty chairs, and hello to effortless operations.</p>
+        <div class="hero-cta">
+          <a href="#live-demo" class="btn btn-primary"><i class="fa-regular fa-calendar-check"></i> Try Live Booking Demo</a>
+          <a href="#features" class="btn btn-white">Explore Features <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Floating Trust Badge -->
+    <div class="hero-trust-badge">
+      <div class="badge-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <div class="badge-text">
+        <h4>100% Secure Bookings</h4>
+        <p>Real-time stylist calendar syncing</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROBLEM / SOLUTION SECTION
+       ========================================== -->
+  <section class="problem-solution reveal" id="problem-solution">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Operational Insights</span>
+        <h2 class="section-title">The Friction Salons Face — & How AuraSalon Solves It</h2>
+        <p class="section-description">Manual booking workflows create hidden bottlenecks. Our integrated digital experience turns operational headaches into elegant growth channels.</p>
+      </div>
+      
+      <div class="prob-sol-grid">
+        <!-- Problem Block 1 -->
+        <div class="prob-card-container">
+          <div class="ps-card problem">
+            <span class="ps-badge">The Bottleneck</span>
+            <h3><i class="fa-solid fa-phone-slash"></i> Phone-Call-Only Bookings</h3>
+            <p>Receptionists spend hours writing down appointments. When lines are busy, bookings are missed. Customers are forced to call only during business hours.</p>
+          </div>
+          <div class="ps-card problem">
+            <span class="ps-badge">The Revenue Loss</span>
+            <h3><i class="fa-solid fa-calendar-xmark"></i> Late No-Shows & Cancellations</h3>
+            <p>Without reminders, clients forget appointments, leaving salons with empty slots, unpaid staff, and lost daily revenue that cannot be recovered.</p>
+          </div>
+        </div>
+        
+        <!-- Solution Block 2 -->
+        <div class="prob-card-container">
+          <div class="ps-card solution">
+            <span class="ps-badge">The Solution</span>
+            <h3><i class="fa-solid fa-globe"></i> 24/7 Digital Self-Service</h3>
+            <p>Clients easily browse services, pick stylists, and book times from their phone anytime. Automatically fill schedules even while the salon is closed.</p>
+          </div>
+          <div class="ps-card solution">
+            <span class="ps-badge">The Solution</span>
+            <h3><i class="fa-solid fa-circle-check"></i> Automated Reminders & Fees</h3>
+            <p>AuraSalon sends automated SMS and email notifications. Integrated pre-authorization or deposit systems keep cancellations and no-shows below 2%.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE LIVE PREVIEW AREA (DEMO)
+       ========================================== */ -->
+  <section class="live-demo-section reveal" id="live-demo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Experience It Live</span>
+        <h2 class="section-title">Try the Interactive App Demo</h2>
+        <p class="section-description">Interact with both sides of the system. Switch between the client-facing booking calendar and the real-time manager dashboard.</p>
+      </div>
+      
+      <!-- Interactive Selector Tabs -->
+      <div class="demo-tabs">
+        <button class="demo-tab-btn active" id="tab-btn-client">
+          <i class="fa-solid fa-user-check"></i> Client Booking Flow
+        </button>
+        <button class="demo-tab-btn" id="tab-btn-admin">
+          <i class="fa-solid fa-chart-line"></i> Staff Admin Dashboard
+        </button>
+      </div>
+      
+      <!-- Container representing Browser Mockup -->
+      <div class="demo-container">
+        <!-- Mock Browser Bar -->
+        <div class="demo-header">
+          <div class="demo-title-bar">
+            <div class="dot-indicators">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="demo-header-label" id="demo-mode-indicator">aurasalon.com/book</span>
+          </div>
+          <div class="demo-header-label"><i class="fa-solid fa-lock"></i> SSL Secured</div>
+        </div>
+        
+        <div class="demo-content-wrapper">
+          <!-- PANEL A: CLIENT BOOKING SYSTEM -->
+          <div class="demo-panel active" id="panel-client">
+            <div class="booking-wizard">
+              <div class="wizard-steps-container">
+                <div class="wizard-steps">
+                  <div class="step-indicator active" id="step-ind-1">1. Service</div>
+                  <div class="step-indicator" id="step-ind-2">2. Stylist</div>
+                  <div class="step-indicator" id="step-ind-3">3. Date & Time</div>
+                  <div class="step-indicator" id="step-ind-4">4. Confirm</div>
+                </div>
+                
+                <div class="step-content">
+                  <!-- Step 1: Services selection -->
+                  <div class="booking-step active" id="booking-step-1">
+                    <h3 style="margin-bottom: 15px;">Select a Luxury Service</h3>
+                    <div class="services-grid">
+                      <div class="service-card selected" data-id="1" data-name="Signature Cut & Blowout" data-price="85" data-duration="60 min">
+                        <div class="service-info">
+                          <h4>Signature Cut & Blowout</h4>
+                          <p><i class="fa-regular fa-clock"></i> 60 min | Style consultations</p>
+                        </div>
+                        <div class="service-price">$85</div>
+                      </div>
+                      
+                      <div class="service-card" data-id="2" data-name="Balayage & Color Gloss" data-price="180" data-duration="150 min">
+                        <div class="service-info">
+                          <h4>Balayage & Color Gloss</h4>
+                          <p><i class="fa-regular fa-clock"></i> 150 min | Hair painting & gloss</p>
+                        </div>
+                        <div class="service-price">$180</div>
+                      </div>
+                      
+                      <div class="service-card" data-id="3" data-name="Spa Manicure & Pedicure" data-price="65" data-duration="75 min">
+                        <div class="service-info">
+                          <h4>Spa Manicure & Pedicure</h4>
+                          <p><i class="fa-regular fa-clock"></i> 75 min | Scrub, mask, cuticle care</p>
+                        </div>
+                        <div class="service-price">$65</div>
+                      </div>
+                      
+                      <div class="service-card" data-id="4" data-name="HydraFacial Glow Treatment" data-price="120" data-duration="45 min">
+                        <div class="service-info">
+                          <h4>HydraFacial Glow</h4>
+                          <p><i class="fa-regular fa-clock"></i> 45 min | Hydration booster facial</p>
+                        </div>
+                        <div class="service-price">$120</div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- Step 2: Stylist selection -->
+                  <div class="booking-step" id="booking-step-2">
+                    <h3 style="margin-bottom: 15px;">Choose a Specialist</h3>
+                    <div class="stylist-grid">
+                      <div class="stylist-card selected" data-id="isabella" data-name="Isabella Rose" data-specialty="Master Stylist">
+                        <div class="stylist-avatar">IR</div>
+                        <div class="stylist-details">
+                          <h4>Isabella Rose</h4>
+                          <p>Specializes in Balayage, Precision Cuts & Restyling</p>
+                        </div>
+                        <span class="stylist-badge">Available Today</span>
+                      </div>
+                      
+                      <div class="stylist-card" data-id="marcus" data-name="Marcus Chen" data-specialty="Nail Specialist">
+                        <div class="stylist-avatar">MC</div>
+                        <div class="stylist-details">
+                          <h4>Marcus Chen</h4>
+                          <p>Specializes in Nail Art, Manicures & Spa Therapy</p>
+                        </div>
+                        <span class="stylist-badge">Available Today</span>
+                      </div>
+                      
+                      <div class="stylist-card" data-id="sophia" data-name="Sophia Bennett" data-specialty="Aesthetician">
+                        <div class="stylist-avatar">SB</div>
+                        <div class="stylist-details">
+                          <h4>Sophia Bennett</h4>
+                          <p>Specializes in Advanced Facials, Peels & Aromatherapy</p>
+                        </div>
+                        <span class="stylist-badge">Available Today</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- Step 3: Date & Time selector -->
+                  <div class="booking-step" id="booking-step-3">
+                    <h3 style="margin-bottom: 15px;">Select Date & Time</h3>
+                    <div class="datetime-container">
+                      <div class="calendar-mini">
+                        <div class="cal-header">
+                          <span>August 2026</span>
+                          <div>
+                            <i class="fa-solid fa-chevron-left" style="cursor: pointer; margin-right: 10px;"></i>
+                            <i class="fa-solid fa-chevron-right" style="cursor: pointer;"></i>
+                          </div>
+                        </div>
+                        <div class="cal-grid">
+                          <span class="cal-day-label">M</span>
+                          <span class="cal-day-label">T</span>
+                          <span class="cal-day-label">W</span>
+                          <span class="cal-day-label">T</span>
+                          <span class="cal-day-label">F</span>
+                          <span class="cal-day-label">S</span>
+                          <span class="cal-day-label">S</span>
+                          
+                          <!-- Week 1 empty offset -->
+                          <span class="cal-day empty"></span>
+                          <span class="cal-day empty"></span>
+                          <span class="cal-day empty"></span>
+                          <span class="cal-day empty"></span>
+                          <span class="cal-day disabled">24</span>
+                          <span class="cal-day disabled">25</span>
+                          <span class="cal-day disabled">26</span>
+                          
+                          <!-- Current / Future slots -->
+                          <span class="cal-day selected" data-day="27">27</span>
+                          <span class="cal-day" data-day="28">28</span>
+                          <span class="cal-day" data-day="29">29</span>
+                          <span class="cal-day" data-day="30">30</span>
+                          <span class="cal-day" data-day="31">31</span>
+                          <span class="cal-day disabled">1</span>
+                          <span class="cal-day disabled">2</span>
+                        </div>
+                      </div>
+                      
+                      <div class="time-slots">
+                        <span style="font-size: 0.85rem; font-weight: 500;">Available Slots:</span>
+                        <div class="time-slots-grid">
+                          <button class="time-slot selected" data-time="09:00 AM">09:00 AM</button>
+                          <button class="time-slot" data-time="11:30 AM">11:30 AM</button>
+                          <button class="time-slot" data-time="02:00 PM">02:00 PM</button>
+                          <button class="time-slot" data-time="04:30 PM">04:30 PM</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- Step 4: Client info input form -->
+                  <div class="booking-step" id="booking-step-4">
+                    <h3 style="margin-bottom: 15px;">Complete Reservation</h3>
+                    <form class="booking-form" id="booking-wizard-form" onsubmit="return false;">
+                      <div class="input-row">
+                        <div class="form-group">
+                          <label for="booking-name">Full Name</label>
+                          <input type="text" id="booking-name" placeholder="E.g., Clara Oswald" required>
+                        </div>
+                        <div class="form-group">
+                          <label for="booking-email">Email Address</label>
+                          <input type="email" id="booking-email" placeholder="clara@example.com" required>
+                        </div>
+                      </div>
+                      <div class="form-group">
+                        <label for="booking-notes">Stylist Notes (Preferences)</label>
+                        <input type="text" id="booking-notes" placeholder="E.g., Prefer natural hair products, focus on styling.">
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Side Checkout Panel summary -->
+              <div class="wizard-summary">
+                <h4 class="summary-title">Booking Summary</h4>
+                <div class="summary-details">
+                  <div class="summary-item">
+                    <span class="summary-label">Service</span>
+                    <span class="summary-val" id="sum-service">Signature Cut & Blowout</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">Specialist</span>
+                    <span class="summary-val" id="sum-stylist">Isabella Rose</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">Schedule</span>
+                    <span class="summary-val" id="sum-time">Aug 27, 2026 @ 09:00 AM</span>
+                  </div>
+                  <div class="summary-item">
+                    <span class="summary-label">Deposit Required</span>
+                    <span class="summary-val">$0.00 (Pay at Salon)</span>
+                  </div>
+                  <div class="summary-total">
+                    <span>Total Amount</span>
+                    <span class="summary-total-price" id="sum-total">$85</span>
+                  </div>
+                </div>
+                
+                <div class="wizard-nav-btns">
+                  <button class="btn btn-secondary" id="btn-back" disabled><i class="fa-solid fa-angle-left"></i> Back</button>
+                  <button class="btn btn-primary" id="btn-next">Next <i class="fa-solid fa-angle-right"></i></button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Success Panel -->
+            <div class="success-panel" id="booking-success-panel">
+              <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h3>Appointment Reserved!</h3>
+              <p>An automated confirmation email has been dispatched to <strong id="success-email-holder">your email</strong>. Your booking details are synchronized with our team.</p>
+              <div style="display: flex; gap: 15px;">
+                <button class="btn btn-primary" id="btn-book-another">Book Another Service</button>
+                <button class="btn btn-secondary" id="btn-view-dashboard-sync">View In Admin Dashboard</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- PANEL B: STAFF ADMIN DASHBOARD -->
+          <div class="demo-panel" id="panel-admin">
+            <div class="dashboard-grid">
+              <aside class="dash-sidebar">
+                <div class="dash-menu-item active"><i class="fa-solid fa-calendar-days"></i> Appointments</div>
+                <div class="dash-menu-item"><i class="fa-solid fa-users"></i> Client Directory</div>
+                <div class="dash-menu-item"><i class="fa-solid fa-user-tie"></i> Staff Schedules</div>
+                <div class="dash-menu-item"><i class="fa-solid fa-circle-info"></i> System Reports</div>
+              </aside>
+              
+              <main class="dash-main">
+                <!-- Metrics Bar -->
+                <div class="dash-metrics">
+                  <div class="metric-card">
+                    <div class="metric-title">Daily Revenue</div>
+                    <div class="metric-value" id="dash-revenue-val">$840.00</div>
+                    <div class="metric-change"><i class="fa-solid fa-arrow-trend-up"></i> +12% from yesterday</div>
+                  </div>
+                  <div class="metric-card">
+                    <div class="metric-title">Active Bookings</div>
+                    <div class="metric-value" id="dash-active-bookings">8 Today</div>
+                    <div class="metric-change" style="color: var(--gold-matte);"><i class="fa-solid fa-clock"></i> 3 pending check-in</div>
+                  </div>
+                  <div class="metric-card">
+                    <div class="metric-title">Customer Rating</div>
+                    <div class="metric-value">4.92 / 5.0</div>
+                    <div class="metric-change"><i class="fa-solid fa-star"></i> 94 total reviews</div>
+                  </div>
+                </div>
+                
+                <!-- Table representing live queue -->
+                <div class="dash-table-container">
+                  <div class="dash-table-header">
+                    <h4>Today's Appointment Schedule</h4>
+                    <span class="dash-badge-pill">Live Synced Status</span>
+                  </div>
+                  <table class="dash-table">
+                    <thead>
+                      <tr>
+                        <th>Client</th>
+                        <th>Service</th>
+                        <th>Stylist</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="dash-appointments-tbody">
+                      <tr>
+                        <td><strong>Emily Watson</strong></td>
+                        <td>HydraFacial Glow</td>
+                        <td>Sophia Bennett</td>
+                        <td>08:00 AM</td>
+                        <td><span class="dash-status status-completed">Completed</span></td>
+                        <td><span style="color: rgba(0,0,0,0.3); font-size: 0.75rem;">Archived</span></td>
+                      </tr>
+                      <!-- Added dynamic slot will inject here -->
+                      <tr id="dash-dynamic-row" style="display: none;">
+                        <td><strong id="dyn-client-name">Clara Oswald</strong></td>
+                        <td id="dyn-service-name">Signature Cut & Blowout</td>
+                        <td id="dyn-stylist-name">Isabella Rose</td>
+                        <td id="dyn-time">09:00 AM</td>
+                        <td><span class="dash-status status-confirmed" id="dyn-status">Confirmed</span></td>
+                        <td><button class="table-action-btn" id="dyn-action-btn">Complete</button></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Sarah Jenkins</strong></td>
+                        <td>Signature Cut & Blowout</td>
+                        <td>Isabella Rose</td>
+                        <td>10:30 AM</td>
+                        <td><span class="dash-status status-confirmed">Confirmed</span></td>
+                        <td><button class="table-action-btn check-in-btn">Complete</button></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Jessica Alba</strong></td>
+                        <td>Spa Manicure & Pedicure</td>
+                        <td>Marcus Chen</td>
+                        <td>11:00 AM</td>
+                        <td><span class="dash-status status-pending">Pending</span></td>
+                        <td><button class="table-action-btn check-in-btn">Confirm</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </main>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CORE FEATURES SECTION
+       ========================================== -->
+  <section class="features reveal" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Features Built for Conversion</span>
+        <h2 class="section-title">Core Management Engine Features</h2>
+        <p class="section-description">AuraSalon bridges the gap between client convenience and business intelligence. We've packed the system with tools to support every role in your business.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper"><i class="fa-regular fa-calendar-check"></i></div>
+          <h3>Seamless Online Booking</h3>
+          <p>Clients book and reschedule in real-time, instantly updated across calendars with responsive interfaces built for mobile screen sizes.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper"><i class="fa-solid fa-list-check"></i></div>
+          <h3>Dynamic Pricing & Menus</h3>
+          <p>Easily edit service lists, package items, tiered stylist rates, and add seasonal custom promotions within seconds.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper"><i class="fa-solid fa-user-clock"></i></div>
+          <h3>Staff Rosters & Capacity</h3>
+          <p>Manage stylist rosters, shifts, vacation tracking, and custom daily capacity rules to eliminate booking overlaps.</p>
+        </div>
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper"><i class="fa-solid fa-id-card-clip"></i></div>
+          <h3>Client CRM & Preferences</h3>
+          <p>Store individual customer history, formula logs, stylist preferences, allergy profiles, and previous visual styles.</p>
+        </div>
+        <!-- Feature 5 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3>Reporting & Dashboard</h3>
+          <p>Track retail vs service sales, overall stylist commissions, active client counts, booking ratios, and monthly profit logs.</p>
+        </div>
+        <!-- Feature 6 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Role Access Management</h3>
+          <p>Configure dashboard permissions tailored for owners, store receptionists, and individual salon stylists.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       HOW IT WORKS / SALON WORKFLOW TIMELINE
+       ========================================== -->
+  <section class="workflow dark-section reveal" id="workflow">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" style="color: var(--gold-matte);">System Flow</span>
+        <h2 class="section-title">The AuraSalon Connected Workflow</h2>
+        <p class="section-description" style="color: rgba(255,255,255,0.7);">Visualizing how a single transaction triggers actions across the booking and management panels.</p>
+      </div>
+      
+      <div class="timeline-container">
+        <!-- Step 1 -->
+        <div class="timeline-step left-step">
+          <div class="timeline-content">
+            <span class="timeline-step-num">01</span>
+            <h3>Client Browses Menu</h3>
+            <p>Customer navigates to your mobile-friendly website, reviewing services, service costs, and hair/nails/spa portfolio works.</p>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="timeline-step right-step">
+          <div class="timeline-content">
+            <span class="timeline-step-num">02</span>
+            <h3>Selects Stylist & Time</h3>
+            <p>Customer selects their favorite specialist, chooses an open appointment slot, and enters detail preferences.</p>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="timeline-step left-step">
+          <div class="timeline-content">
+            <span class="timeline-step-num">03</span>
+            <h3>Instantly Logs in Dashboard</h3>
+            <p>Calendar automatically coordinates reservation. Management and stylist dashboards trigger alerts of the new booking instantly.</p>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div class="timeline-step right-step">
+          <div class="timeline-content">
+            <span class="timeline-step-num">04</span>
+            <h3>Service & Record Update</h3>
+            <p>Service is delivered in salon. Stylist opens customer profile directly on tablet to log formulas, and marks slot completed.</p>
+          </div>
+        </div>
+        <!-- Step 5 -->
+        <div class="timeline-step left-step">
+          <div class="timeline-content">
+            <span class="timeline-step-num">05</span>
+            <h3>Automated Business Reports</h3>
+            <p>Client pays. Checkout completes. Daily metrics immediately log salon revenue stats, tips, and inventory updates.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SCREENSHOTS / MOCKUPS GALLERY
+       ========================================== -->
+  <section class="gallery reveal" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Visual Previews</span>
+        <h2 class="section-title">Explore the Product Interfaces</h2>
+        <p class="section-description">High-fidelity UI mockups detailing salon-specific client screens, staff workflows, and administrative settings.</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <!-- Gallery Card 1 -->
+        <div class="gallery-item" data-mockup="menu">
+          <div class="gallery-img-placeholder">
+            <img src="assets/service-hair.svg" alt="Service Menu Screen Mockup">
+            <div class="gallery-overlay">
+              <span class="gallery-overlay-btn"><i class="fa-solid fa-expand"></i> View Live UI</span>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h4>Service Menu Editor</h4>
+            <p>Admin configuration interface to edit stylist service options and tiers.</p>
+          </div>
+        </div>
+        
+        <!-- Gallery Card 2 -->
+        <div class="gallery-item" data-mockup="calendar">
+          <div class="gallery-img-placeholder">
+            <img src="assets/service-nails.svg" alt="Admin Scheduling Calendar Mockup">
+            <div class="gallery-overlay">
+              <span class="gallery-overlay-btn"><i class="fa-solid fa-expand"></i> View Live UI</span>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h4>Staff Calendar Grid</h4>
+            <p>Admin scheduler showing drag-and-drop stylist shifts and booking updates.</p>
+          </div>
+        </div>
+        
+        <!-- Gallery Card 3 -->
+        <div class="gallery-item" data-mockup="profile">
+          <div class="gallery-img-placeholder">
+            <img src="assets/service-spa.svg" alt="Client Preferences CRM Card Mockup">
+            <div class="gallery-overlay">
+              <span class="gallery-overlay-btn"><i class="fa-solid fa-expand"></i> View Live UI</span>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h4>Client Preference Card</h4>
+            <p>Stylist-view digital sheet containing notes, styling records, and visit logs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MODAL OVERLAY (FOR INTERACTIVE MOCKUPS)
+       ========================================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h4 class="modal-title" id="modal-title-display">Mockup Screen Preview</h4>
+        <button class="modal-close" id="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        
+        <!-- Mockup Content: Service Menu Editor -->
+        <div class="mockup-screen" id="mockup-screen-menu">
+          <p style="margin-bottom: 20px; font-size: 0.9rem;">This editor allows salon managers to quickly modify treatments, pricing ranges, and configure durations in real time.</p>
+          <div style="border: 1px solid rgba(0,0,0,0.1); border-radius: 12px; padding: 20px;">
+            <h4 style="margin-bottom: 15px; border-bottom: 1px solid rgba(0,0,0,0.05); padding-bottom: 8px;">Hair Category Settings</h4>
+            <div class="menu-mockup-item">
+              <div>
+                <strong>Women's Haircut & Blowout</strong>
+                <p style="font-size: 0.75rem; color: rgba(0,0,0,0.4)">Duration: 60 mins | Standard Stylist pricing</p>
+              </div>
+              <span style="color: var(--gold-matte); font-weight: 600;">$85.00</span>
+            </div>
+            <div class="menu-mockup-item">
+              <div>
+                <strong>Full Highlights & Toner</strong>
+                <p style="font-size: 0.75rem; color: rgba(0,0,0,0.4)">Duration: 120 mins | Master Stylist pricing</p>
+              </div>
+              <span style="color: var(--gold-matte); font-weight: 600;">$210.00</span>
+            </div>
+            <div class="menu-mockup-item">
+              <div>
+                <strong>Keratin Infusion Therapy</strong>
+                <p style="font-size: 0.75rem; color: rgba(0,0,0,0.4)">Duration: 90 mins | Premium Care pricing</p>
+              </div>
+              <span style="color: var(--gold-matte); font-weight: 600;">$165.00</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mockup Content: Calendar Grid -->
+        <div class="mockup-screen" id="mockup-screen-calendar">
+          <p style="margin-bottom: 20px; font-size: 0.9rem;">View showing staff calendar syncing. Staff see real-time updates of booking slots to optimize work shift configurations.</p>
+          <div style="border: 1px solid rgba(0,0,0,0.1); border-radius: 12px; padding: 20px; background: var(--warm-cream);">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+              <strong>Stylist Availability Grid (Today)</strong>
+              <span style="font-size: 0.8rem; background: var(--gold-matte); color: var(--pure-white); padding: 2px 8px; border-radius: 4px;">Aug 27, 2026</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px;">
+              <div style="background: var(--pure-white); padding: 15px; border-radius: 8px; border-top: 4px solid var(--gold-matte);">
+                <strong>Isabella R.</strong>
+                <p style="font-size: 0.75rem; margin-top: 8px;"><i class="fa-solid fa-check" style="color: #55b38a;"></i> 09:00 AM (Clara O.)</p>
+                <p style="font-size: 0.75rem;"><i class="fa-solid fa-circle" style="color: #d4af37;"></i> 10:30 AM (Sarah J.)</p>
+                <p style="font-size: 0.75rem;"><i class="fa-solid fa-plus-circle"></i> 02:00 PM Open</p>
+              </div>
+              <div style="background: var(--pure-white); padding: 15px; border-radius: 8px; border-top: 4px solid var(--gold-matte);">
+                <strong>Marcus C.</strong>
+                <p style="font-size: 0.75rem; margin-top: 8px;"><i class="fa-solid fa-plus-circle"></i> 09:00 AM Open</p>
+                <p style="font-size: 0.75rem;"><i class="fa-solid fa-circle" style="color: #ffbd2e;"></i> 11:00 AM (Jessica A.)</p>
+                <p style="font-size: 0.75rem;"><i class="fa-solid fa-plus-circle"></i> 01:30 PM Open</p>
+              </div>
+              <div style="background: var(--pure-white); padding: 15px; border-radius: 8px; border-top: 4px solid var(--gold-matte);">
+                <strong>Sophia B.</strong>
+                <p style="font-size: 0.75rem; margin-top: 8px;"><i class="fa-solid fa-check" style="color: #55b38a;"></i> 08:00 AM (Emily W.)</p>
+                <p style="font-size: 0.75rem;"><i class="fa-solid fa-plus-circle"></i> 10:30 AM Open</p>
+                <p style="font-size: 0.75rem;"><i class="fa-solid fa-plus-circle"></i> 12:00 PM Open</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mockup Content: Client CRM profile -->
+        <div class="mockup-screen" id="mockup-screen-profile">
+          <p style="margin-bottom: 20px; font-size: 0.9rem;">Ensure personalized service by tracking client styling logs, chemical preferences, hair types, and visit history logs.</p>
+          <div class="profile-card">
+            <div class="profile-header">
+              <div class="profile-avatar">CW</div>
+              <div class="profile-name">
+                <h4>Clara Watson</h4>
+                <p>Client since March 2025 | 14 total visits</p>
+              </div>
+            </div>
+            <div class="profile-notes">
+              <h5>Stylist Consultation Notes</h5>
+              <p>Clara prefers organic botanical-infused conditioning masks. Stylist Isabella uses Goldwell 6N formula on roots (35 min process). Prefers light styling spray, no heavy oils.</p>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: rgba(0,0,0,0.4); margin-top: 15px;">
+              <span>Last booking: Aug 12, 2026</span>
+              <span>Primary Stylist: Isabella Rose</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       WHY THIS MATTERS (VALUE PROP) & TRUST SIGNALS
+       ========================================== -->
+  <section class="value-prop dark-section reveal" id="value-prop">
+    <div class="container">
+      <div class="value-prop-grid">
+        <!-- Text details -->
+        <div>
+          <span class="section-subtitle" style="color: var(--gold-matte);">The Bottom Line</span>
+          <h2 class="section-title" style="color: var(--pure-white);">Why Modern Salon Software Matters</h2>
+          <p style="margin-bottom: 30px; color: rgba(255, 255, 255, 0.7);">Operating a salon requires continuous client service. Our management platform removes organizational barriers so stylists can focus entirely on craft.</p>
+          
+          <div class="vp-benefits-list">
+            <div class="benefit-item">
+              <div class="benefit-check"><i class="fa-solid fa-check"></i></div>
+              <div class="benefit-text">
+                <h4>Increased Booking Frequency</h4>
+                <p>Clients book 25% more appointments when scheduling is available directly from mobile screens on-demand.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check"><i class="fa-solid fa-check"></i></div>
+              <div class="benefit-text">
+                <h4>Dramatically Lower No-Shows</h4>
+                <p>Ensure client attendance with automated email and SMS reminders containing appointment confirmation links.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check"><i class="fa-solid fa-check"></i></div>
+              <div class="benefit-text">
+                <h4>Saves Hours of Phone Work</h4>
+                <p>Reclaim up to 15 administrative hours weekly by automating routine inquiries and booking calendar tasks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Big Stat counters -->
+        <div class="vp-stats-container">
+          <div class="stat-card">
+            <div class="stat-number">35%</div>
+            <div class="stat-label">Mobile Booking Increase</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">80%</div>
+            <div class="stat-label">Reduction in No-Shows</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">15h</div>
+            <div class="stat-label">Saved Weekly on Phone Call Admin</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Client Retention Index</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Trust Signals Row -->
+      <div class="trust-badges-bar">
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-fingerprint"></i>
+          <span>Secure Client Cloud Data</span>
+        </div>
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-rotate"></i>
+          <span>Real-time Calendar Syncing</span>
+        </div>
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <span>Fully Responsive Design</span>
+        </div>
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-credit-card"></i>
+          <span>Integrated Payment Prep</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT / CTA SECTION
+       ========================================== -->
+  <section class="contact reveal" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info Column -->
+        <div class="contact-info-container">
+          <div>
+            <span class="section-subtitle">Get Started</span>
+            <h2 class="section-title">Want a Booking System Like This for Your Salon?</h2>
+            <p>Elevate your business brand online. Let's discuss custom scheduling, online dashboards, and styling themes tailor-made for your parlour or spa.</p>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-text">
+              <h4>Direct Email Inquiry</h4>
+              <p>hello@duotechsolutions.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+            <div class="contact-text">
+              <h4>Custom Platform Integrations</h4>
+              <p>Custom workflows, tiered rates, point-of-sale checkouts, and custom booking forms built to order.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Form Card -->
+        <div class="contact-form-container">
+          <form class="contact-form" id="portfolio-contact-form" onsubmit="return false;">
+            <div class="form-row">
+              <div class="form-input-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" placeholder="Clara Watson" required>
+              </div>
+              <div class="form-input-group">
+                <label for="contact-biz">Business Name</label>
+                <input type="text" id="contact-biz" placeholder="Aura Spa & Salon" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-input-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="clara@aurasalon.com" required>
+              </div>
+              <div class="form-input-group">
+                <label for="contact-service">Salon Type</label>
+                <select id="contact-service" required>
+                  <option value="" disabled selected>Select category</option>
+                  <option value="hair">Hair Salon</option>
+                  <option value="nails">Nail Spa</option>
+                  <option value="skin">Skin & Spa Care</option>
+                  <option value="multi">All-in-One Parlour</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-input-group">
+              <label for="contact-msg">Tell Us About Your Project</label>
+              <textarea id="contact-msg" placeholder="Let us know how many stylists, services, and scheduling rules you require..." required></textarea>
+            </div>
+            
+            <button class="btn btn-primary" style="width: 100%;" id="btn-submit-contact">Request Custom Quote <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+          
+          <!-- Success State -->
+          <div class="form-success-wrapper" id="contact-success-state">
+            <div class="success-icon"><i class="fa-solid fa-envelope-circle-check"></i></div>
+            <h3>Inquiry Dispatched!</h3>
+            <p>Thank you for reaching out. We will review your business requirements and contact you within 24 business hours.</p>
+            <button class="btn btn-secondary" id="btn-reset-contact" style="margin-top: 15px;">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Aura<span>Salon</span></h3>
+          <p>An elegant static demo website illustrating customized booking solutions, schedule logs, and management dashboards for luxury beauty operations.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-dribbble"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Demo Navigation</h4>
+          <ul>
+            <li><a href="#hero">Hero Welcome</a></li>
+            <li><a href="#problem-solution">Workflow Overview</a></li>
+            <li><a href="#live-demo">Interactive System Demo</a></li>
+            <li><a href="#features">Platform Features</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Freelancer Portfolio</h4>
+          <ul>
+            <li><a href="#contact">Hire for Custom Build</a></li>
+            <li><a href="#gallery">View Screens Mockup</a></li>
+            <li><a href="#value-prop">Business Case Details</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-disclaimer">
+        <p>&copy; 2026 AuraSalon Demo Portal. Custom coded by DuoTech Freelance Solutions. This website is a conceptual portfolio piece.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

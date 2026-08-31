@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf5f2" />
+      <stop offset="100%" stop-color="#e5c1b9" stop-opacity="0.3" />
+    </linearGradient>
+    <linearGradient id="gold-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#c5a880" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="600" height="400" rx="20" fill="url(#card-bg)" />
+  <rect x="5" y="5" width="590" height="390" rx="15" fill="none" stroke="#e5c1b9" stroke-width="1.5" opacity="0.3" />
+
+  <!-- Background Decor -->
+  <circle cx="150" cy="150" r="80" fill="#faf7f5" opacity="0.6" />
+  <circle cx="480" cy="280" r="60" fill="#c5a880" opacity="0.1" />
+
+  <!-- Abstract Waves -->
+  <path d="M 50 320 C 180 280, 250 350, 420 300 C 500 270, 540 220, 560 180" fill="none" stroke="url(#gold-stroke)" stroke-width="2.5" opacity="0.4" />
+
+  <!-- Nail Polish Bottle Drawing -->
+  <g transform="translate(160, 140) rotate(-15) scale(0.95)">
+    <!-- Polish Fluid level -->
+    <rect x="15" y="60" width="80" height="85" rx="15" fill="#e5c1b9" opacity="0.9" />
+    <!-- Glass Bottle Body Outline -->
+    <rect x="10" y="55" width="90" height="95" rx="18" fill="none" stroke="#252321" stroke-width="4.5" />
+    <path d="M 20 55 L 20 140" stroke="#faf7f5" stroke-width="2.5" opacity="0.5" />
+    
+    <!-- Bottle Neck -->
+    <path d="M 35 55 L 35 35 L 75 35 L 75 55 Z" fill="#252321" stroke="#252321" stroke-width="2" />
+    
+    <!-- Brush Handle / Cap -->
+    <rect x="30" y="-15" width="50" height="50" rx="6" fill="#252321" />
+    <rect x="40" y="-15" width="10" height="50" fill="url(#gold-stroke)" opacity="0.4" />
+  </g>
+
+  <!-- Stylized Elegant Hand Lines -->
+  <g transform="translate(290, 80) scale(0.85)">
+    <!-- Wrist -->
+    <path d="M 260 260 C 240 220, 200 180, 180 150" fill="none" stroke="#252321" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Palm base & Thumb -->
+    <path d="M 180 150 C 160 120, 130 110, 100 115 C 80 118, 50 135, 30 150 C 15 160, 5 150, 15 135 C 35 110, 75 80, 110 75" fill="none" stroke="#252321" stroke-width="3.5" stroke-linecap="round" />
+    
+    <!-- Index Finger -->
+    <path d="M 120 73 C 120 50, 110 10, 125 5 C 135 2, 140 30, 145 60" fill="none" stroke="#252321" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 124 5 C 125 15, 128 20, 129 20" fill="none" stroke="url(#gold-stroke)" stroke-width="4.5" stroke-linecap="round" /> <!-- Gold Nail -->
+
+    <!-- Middle Finger -->
+    <path d="M 148 60 C 155 35, 150 -10, 165 -15 C 175 -18, 180 20, 182 65" fill="none" stroke="#252321" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 164 -15 C 165 -5, 168 0, 169 0" fill="none" stroke="url(#gold-stroke)" stroke-width="4.5" stroke-linecap="round" /> <!-- Gold Nail -->
+
+    <!-- Ring Finger -->
+    <path d="M 183 67 C 190 45, 192 10, 205 10 C 215 10, 212 40, 210 75" fill="none" stroke="#252321" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 204 10 C 205 20, 207 23, 208 23" fill="none" stroke="url(#gold-stroke)" stroke-width="4.5" stroke-linecap="round" /> <!-- Gold Nail -->
+
+    <!-- Ring on finger -->
+    <circle cx="197" cy="45" r="7" fill="none" stroke="url(#gold-stroke)" stroke-width="2.5" />
+    <circle cx="197" cy="38" r="2.5" fill="#faf7f5" />
+
+    <!-- Little Finger -->
+    <path d="M 211 77 C 220 60, 230 35, 240 35 C 248 35, 240 60, 230 95" fill="none" stroke="#252321" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 238 35 C 238 43, 239 47, 240 47" fill="none" stroke="url(#gold-stroke)" stroke-width="4.5" stroke-linecap="round" /> <!-- Gold Nail -->
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M 240 80 Q 240 90 250 90 Q 240 90 240 100 Q 240 90 230 90 Q 240 90 240 80" fill="#d4af37" />
+  <path d="M 440 200 Q 440 205 445 205 Q 440 205 440 210 Q 440 205 435 205 Q 440 205 440 200" fill="#252321" opacity="0.6" />
+</svg>
